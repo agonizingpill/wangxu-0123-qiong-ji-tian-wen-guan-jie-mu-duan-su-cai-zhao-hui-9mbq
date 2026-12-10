@@ -1,0 +1,35 @@
+{
+  "programs": {
+    "ref": "sky-journey",
+    "title": "北辰航迹",
+    "duration": 42
+  },
+  "rights": {
+    "ref": "right-sky",
+    "program_key": "sky-journey",
+    "holder": "星野社",
+    "expires": "2027-02-01",
+    "valid": true,
+    "programs": "sky-journey"
+  },
+  "channels": {
+    "ref": "dome-a",
+    "dome": "A1",
+    "width": 4096
+  },
+  "packages": {
+    "ref": "pack-1",
+    "program_key": "sky-journey",
+    "right_key": "right-sky",
+    "channel_key": "dome-a",
+    "rights": "right-sky",
+    "channels": "dome-a"
+  },
+  "screenings": {
+    "ref": "screen-1",
+    "package_key": "pack-1",
+    "start": "19:30",
+    "seats": 120,
+    "packages": "pack-1"
+  }
+}

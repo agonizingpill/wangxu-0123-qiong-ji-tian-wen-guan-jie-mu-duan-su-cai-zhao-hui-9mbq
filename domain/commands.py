@@ -1,5 +1,5 @@
 """CLI and HTTP command table for 穹集 · 天文馆节目段素材召回."""
-from domain import programs, rights, channels, packages, screenings
+from domain import programs, rights, channels, packages, screenings, reviews
 
 ALL = ("viewer", "operator", "admin")
 TEAM = ("operator", "admin")
@@ -31,6 +31,14 @@ OPERATIONS = {
     'history-screening': (screenings.history, TEAM),
     'withdraw-screening': (screenings.withdraw, ADMIN),
     'list-screening': (screenings.available, ALL),
+    'open-review-group': (reviews.open, TEAM),
+    'open-review-groups': (reviews.open_many, TEAM),
+    'inspect-review-group': (reviews.inspect, ALL),
+    'history-review-group': (reviews.history, TEAM),
+    'withdraw-review-group': (reviews.withdraw, ADMIN),
+    'list-review-group': (reviews.available, ALL),
+    'submit-review-opinions': (reviews.submit, ALL),
+    'inspect-review-opinions': (reviews.view, ALL),
 }
 
 # Reads and policy-sensitive outcomes observe the newest upstream versions.
@@ -58,6 +66,13 @@ NO_REPLAY = frozenset({
     'history-screening',
     'withdraw-screening',
     'list-screening',
+    'open-review-group',
+    'open-review-groups',
+    'inspect-review-group',
+    'history-review-group',
+    'withdraw-review-group',
+    'list-review-group',
+    'inspect-review-opinions',
 })
 
 

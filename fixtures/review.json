@@ -1,0 +1,1548 @@
+{
+  "programs": [
+    {
+      "ref": "moon-east",
+      "title": "月海·东篇",
+      "duration": 40
+    },
+    {
+      "ref": "moon-west",
+      "title": "月海·西篇",
+      "duration": 42
+    },
+    {
+      "ref": "moon-extra-000",
+      "title": "星海·第0篇",
+      "duration": 30
+    },
+    {
+      "ref": "moon-extra-001",
+      "title": "星海·第1篇",
+      "duration": 30
+    },
+    {
+      "ref": "moon-extra-002",
+      "title": "星海·第2篇",
+      "duration": 30
+    },
+    {
+      "ref": "moon-extra-003",
+      "title": "星海·第3篇",
+      "duration": 30
+    },
+    {
+      "ref": "moon-extra-004",
+      "title": "星海·第4篇",
+      "duration": 30
+    }
+  ],
+  "rights": [
+    {
+      "ref": "right-moon-east",
+      "program_key": "moon-east",
+      "holder": "星野社",
+      "expires": "2027-02-01",
+      "valid": true,
+      "programs": "moon-east"
+    },
+    {
+      "ref": "right-moon-west",
+      "program_key": "moon-west",
+      "holder": "星野社",
+      "expires": "2027-02-01",
+      "valid": true,
+      "programs": "moon-west"
+    },
+    {
+      "ref": "right-moon-extra-000",
+      "program_key": "moon-extra-000",
+      "holder": "星野社",
+      "expires": "2027-02-01",
+      "valid": true,
+      "programs": "moon-extra-000"
+    },
+    {
+      "ref": "right-moon-extra-001",
+      "program_key": "moon-extra-001",
+      "holder": "星野社",
+      "expires": "2027-02-01",
+      "valid": true,
+      "programs": "moon-extra-001"
+    },
+    {
+      "ref": "right-moon-extra-002",
+      "program_key": "moon-extra-002",
+      "holder": "星野社",
+      "expires": "2027-02-01",
+      "valid": true,
+      "programs": "moon-extra-002"
+    },
+    {
+      "ref": "right-moon-extra-003",
+      "program_key": "moon-extra-003",
+      "holder": "星野社",
+      "expires": "2027-02-01",
+      "valid": true,
+      "programs": "moon-extra-003"
+    },
+    {
+      "ref": "right-moon-extra-004",
+      "program_key": "moon-extra-004",
+      "holder": "星野社",
+      "expires": "2027-02-01",
+      "valid": true,
+      "programs": "moon-extra-004"
+    }
+  ],
+  "channels": [
+    {
+      "ref": "dome-b",
+      "dome": "B1",
+      "width": 4096
+    }
+  ],
+  "packages": [
+    {
+      "ref": "pack-moon-east-000",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-001",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-002",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-003",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-004",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-005",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-006",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-007",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-008",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-009",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-010",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-011",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-012",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-013",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-014",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-015",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-016",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-017",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-018",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-019",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-020",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-021",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-022",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-023",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-024",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-025",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-026",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-027",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-028",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-029",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-030",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-031",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-032",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-033",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-034",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-035",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-036",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-037",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-038",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-039",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-040",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-041",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-042",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-043",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-044",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-045",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-046",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-047",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-048",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-049",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-050",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-051",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-052",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-053",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-054",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-055",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-056",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-057",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-058",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-059",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-060",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-061",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-062",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-063",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-064",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-065",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-066",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-067",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-068",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-069",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-070",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-071",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-072",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-073",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-074",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-075",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-076",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-077",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-078",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-079",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-080",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-081",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-082",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-083",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-084",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-085",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-086",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-087",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-088",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-east-089",
+      "program_key": "moon-east",
+      "right_key": "right-moon-east",
+      "channel_key": "dome-b",
+      "rights": "right-moon-east",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-west-000",
+      "program_key": "moon-west",
+      "right_key": "right-moon-west",
+      "channel_key": "dome-b",
+      "rights": "right-moon-west",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-extra-000",
+      "program_key": "moon-extra-000",
+      "right_key": "right-moon-extra-000",
+      "channel_key": "dome-b",
+      "rights": "right-moon-extra-000",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-extra-001",
+      "program_key": "moon-extra-001",
+      "right_key": "right-moon-extra-001",
+      "channel_key": "dome-b",
+      "rights": "right-moon-extra-001",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-extra-002",
+      "program_key": "moon-extra-002",
+      "right_key": "right-moon-extra-002",
+      "channel_key": "dome-b",
+      "rights": "right-moon-extra-002",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-extra-003",
+      "program_key": "moon-extra-003",
+      "right_key": "right-moon-extra-003",
+      "channel_key": "dome-b",
+      "rights": "right-moon-extra-003",
+      "channels": "dome-b"
+    },
+    {
+      "ref": "pack-moon-extra-004",
+      "program_key": "moon-extra-004",
+      "right_key": "right-moon-extra-004",
+      "channel_key": "dome-b",
+      "rights": "right-moon-extra-004",
+      "channels": "dome-b"
+    }
+  ],
+  "screenings": [
+    {
+      "ref": "screen-pack-moon-east-000",
+      "package_key": "pack-moon-east-000",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-000"
+    },
+    {
+      "ref": "screen-pack-moon-east-001",
+      "package_key": "pack-moon-east-001",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-001"
+    },
+    {
+      "ref": "screen-pack-moon-east-002",
+      "package_key": "pack-moon-east-002",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-002"
+    },
+    {
+      "ref": "screen-pack-moon-east-003",
+      "package_key": "pack-moon-east-003",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-003"
+    },
+    {
+      "ref": "screen-pack-moon-east-004",
+      "package_key": "pack-moon-east-004",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-004"
+    },
+    {
+      "ref": "screen-pack-moon-east-005",
+      "package_key": "pack-moon-east-005",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-005"
+    },
+    {
+      "ref": "screen-pack-moon-east-006",
+      "package_key": "pack-moon-east-006",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-006"
+    },
+    {
+      "ref": "screen-pack-moon-east-007",
+      "package_key": "pack-moon-east-007",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-007"
+    },
+    {
+      "ref": "screen-pack-moon-east-008",
+      "package_key": "pack-moon-east-008",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-008"
+    },
+    {
+      "ref": "screen-pack-moon-east-009",
+      "package_key": "pack-moon-east-009",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-009"
+    },
+    {
+      "ref": "screen-pack-moon-east-010",
+      "package_key": "pack-moon-east-010",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-010"
+    },
+    {
+      "ref": "screen-pack-moon-east-011",
+      "package_key": "pack-moon-east-011",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-011"
+    },
+    {
+      "ref": "screen-pack-moon-east-012",
+      "package_key": "pack-moon-east-012",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-012"
+    },
+    {
+      "ref": "screen-pack-moon-east-013",
+      "package_key": "pack-moon-east-013",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-013"
+    },
+    {
+      "ref": "screen-pack-moon-east-014",
+      "package_key": "pack-moon-east-014",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-014"
+    },
+    {
+      "ref": "screen-pack-moon-east-015",
+      "package_key": "pack-moon-east-015",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-015"
+    },
+    {
+      "ref": "screen-pack-moon-east-016",
+      "package_key": "pack-moon-east-016",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-016"
+    },
+    {
+      "ref": "screen-pack-moon-east-017",
+      "package_key": "pack-moon-east-017",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-017"
+    },
+    {
+      "ref": "screen-pack-moon-east-018",
+      "package_key": "pack-moon-east-018",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-018"
+    },
+    {
+      "ref": "screen-pack-moon-east-019",
+      "package_key": "pack-moon-east-019",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-019"
+    },
+    {
+      "ref": "screen-pack-moon-east-020",
+      "package_key": "pack-moon-east-020",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-020"
+    },
+    {
+      "ref": "screen-pack-moon-east-021",
+      "package_key": "pack-moon-east-021",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-021"
+    },
+    {
+      "ref": "screen-pack-moon-east-022",
+      "package_key": "pack-moon-east-022",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-022"
+    },
+    {
+      "ref": "screen-pack-moon-east-023",
+      "package_key": "pack-moon-east-023",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-023"
+    },
+    {
+      "ref": "screen-pack-moon-east-024",
+      "package_key": "pack-moon-east-024",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-024"
+    },
+    {
+      "ref": "screen-pack-moon-east-025",
+      "package_key": "pack-moon-east-025",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-025"
+    },
+    {
+      "ref": "screen-pack-moon-east-026",
+      "package_key": "pack-moon-east-026",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-026"
+    },
+    {
+      "ref": "screen-pack-moon-east-027",
+      "package_key": "pack-moon-east-027",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-027"
+    },
+    {
+      "ref": "screen-pack-moon-east-028",
+      "package_key": "pack-moon-east-028",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-028"
+    },
+    {
+      "ref": "screen-pack-moon-east-029",
+      "package_key": "pack-moon-east-029",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-029"
+    },
+    {
+      "ref": "screen-pack-moon-east-030",
+      "package_key": "pack-moon-east-030",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-030"
+    },
+    {
+      "ref": "screen-pack-moon-east-031",
+      "package_key": "pack-moon-east-031",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-031"
+    },
+    {
+      "ref": "screen-pack-moon-east-032",
+      "package_key": "pack-moon-east-032",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-032"
+    },
+    {
+      "ref": "screen-pack-moon-east-033",
+      "package_key": "pack-moon-east-033",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-033"
+    },
+    {
+      "ref": "screen-pack-moon-east-034",
+      "package_key": "pack-moon-east-034",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-034"
+    },
+    {
+      "ref": "screen-pack-moon-east-035",
+      "package_key": "pack-moon-east-035",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-035"
+    },
+    {
+      "ref": "screen-pack-moon-east-036",
+      "package_key": "pack-moon-east-036",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-036"
+    },
+    {
+      "ref": "screen-pack-moon-east-037",
+      "package_key": "pack-moon-east-037",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-037"
+    },
+    {
+      "ref": "screen-pack-moon-east-038",
+      "package_key": "pack-moon-east-038",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-038"
+    },
+    {
+      "ref": "screen-pack-moon-east-039",
+      "package_key": "pack-moon-east-039",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-039"
+    },
+    {
+      "ref": "screen-pack-moon-east-040",
+      "package_key": "pack-moon-east-040",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-040"
+    },
+    {
+      "ref": "screen-pack-moon-east-041",
+      "package_key": "pack-moon-east-041",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-041"
+    },
+    {
+      "ref": "screen-pack-moon-east-042",
+      "package_key": "pack-moon-east-042",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-042"
+    },
+    {
+      "ref": "screen-pack-moon-east-043",
+      "package_key": "pack-moon-east-043",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-043"
+    },
+    {
+      "ref": "screen-pack-moon-east-044",
+      "package_key": "pack-moon-east-044",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-044"
+    },
+    {
+      "ref": "screen-pack-moon-east-045",
+      "package_key": "pack-moon-east-045",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-045"
+    },
+    {
+      "ref": "screen-pack-moon-east-046",
+      "package_key": "pack-moon-east-046",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-046"
+    },
+    {
+      "ref": "screen-pack-moon-east-047",
+      "package_key": "pack-moon-east-047",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-047"
+    },
+    {
+      "ref": "screen-pack-moon-east-048",
+      "package_key": "pack-moon-east-048",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-048"
+    },
+    {
+      "ref": "screen-pack-moon-east-049",
+      "package_key": "pack-moon-east-049",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-049"
+    },
+    {
+      "ref": "screen-pack-moon-east-050",
+      "package_key": "pack-moon-east-050",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-050"
+    },
+    {
+      "ref": "screen-pack-moon-east-051",
+      "package_key": "pack-moon-east-051",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-051"
+    },
+    {
+      "ref": "screen-pack-moon-east-052",
+      "package_key": "pack-moon-east-052",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-052"
+    },
+    {
+      "ref": "screen-pack-moon-east-053",
+      "package_key": "pack-moon-east-053",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-053"
+    },
+    {
+      "ref": "screen-pack-moon-east-054",
+      "package_key": "pack-moon-east-054",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-054"
+    },
+    {
+      "ref": "screen-pack-moon-east-055",
+      "package_key": "pack-moon-east-055",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-055"
+    },
+    {
+      "ref": "screen-pack-moon-east-056",
+      "package_key": "pack-moon-east-056",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-056"
+    },
+    {
+      "ref": "screen-pack-moon-east-057",
+      "package_key": "pack-moon-east-057",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-057"
+    },
+    {
+      "ref": "screen-pack-moon-east-058",
+      "package_key": "pack-moon-east-058",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-058"
+    },
+    {
+      "ref": "screen-pack-moon-east-059",
+      "package_key": "pack-moon-east-059",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-059"
+    },
+    {
+      "ref": "screen-pack-moon-east-060",
+      "package_key": "pack-moon-east-060",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-060"
+    },
+    {
+      "ref": "screen-pack-moon-east-061",
+      "package_key": "pack-moon-east-061",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-061"
+    },
+    {
+      "ref": "screen-pack-moon-east-062",
+      "package_key": "pack-moon-east-062",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-062"
+    },
+    {
+      "ref": "screen-pack-moon-east-063",
+      "package_key": "pack-moon-east-063",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-063"
+    },
+    {
+      "ref": "screen-pack-moon-east-064",
+      "package_key": "pack-moon-east-064",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-064"
+    },
+    {
+      "ref": "screen-pack-moon-east-065",
+      "package_key": "pack-moon-east-065",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-065"
+    },
+    {
+      "ref": "screen-pack-moon-east-066",
+      "package_key": "pack-moon-east-066",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-066"
+    },
+    {
+      "ref": "screen-pack-moon-east-067",
+      "package_key": "pack-moon-east-067",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-067"
+    },
+    {
+      "ref": "screen-pack-moon-east-068",
+      "package_key": "pack-moon-east-068",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-068"
+    },
+    {
+      "ref": "screen-pack-moon-east-069",
+      "package_key": "pack-moon-east-069",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-069"
+    },
+    {
+      "ref": "screen-pack-moon-east-070",
+      "package_key": "pack-moon-east-070",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-070"
+    },
+    {
+      "ref": "screen-pack-moon-east-071",
+      "package_key": "pack-moon-east-071",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-071"
+    },
+    {
+      "ref": "screen-pack-moon-east-072",
+      "package_key": "pack-moon-east-072",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-072"
+    },
+    {
+      "ref": "screen-pack-moon-east-073",
+      "package_key": "pack-moon-east-073",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-073"
+    },
+    {
+      "ref": "screen-pack-moon-east-074",
+      "package_key": "pack-moon-east-074",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-074"
+    },
+    {
+      "ref": "screen-pack-moon-east-075",
+      "package_key": "pack-moon-east-075",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-075"
+    },
+    {
+      "ref": "screen-pack-moon-east-076",
+      "package_key": "pack-moon-east-076",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-076"
+    },
+    {
+      "ref": "screen-pack-moon-east-077",
+      "package_key": "pack-moon-east-077",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-077"
+    },
+    {
+      "ref": "screen-pack-moon-east-078",
+      "package_key": "pack-moon-east-078",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-078"
+    },
+    {
+      "ref": "screen-pack-moon-east-079",
+      "package_key": "pack-moon-east-079",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-079"
+    },
+    {
+      "ref": "screen-pack-moon-east-080",
+      "package_key": "pack-moon-east-080",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-080"
+    },
+    {
+      "ref": "screen-pack-moon-east-081",
+      "package_key": "pack-moon-east-081",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-081"
+    },
+    {
+      "ref": "screen-pack-moon-east-082",
+      "package_key": "pack-moon-east-082",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-082"
+    },
+    {
+      "ref": "screen-pack-moon-east-083",
+      "package_key": "pack-moon-east-083",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-083"
+    },
+    {
+      "ref": "screen-pack-moon-east-084",
+      "package_key": "pack-moon-east-084",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-084"
+    },
+    {
+      "ref": "screen-pack-moon-east-085",
+      "package_key": "pack-moon-east-085",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-085"
+    },
+    {
+      "ref": "screen-pack-moon-east-086",
+      "package_key": "pack-moon-east-086",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-086"
+    },
+    {
+      "ref": "screen-pack-moon-east-087",
+      "package_key": "pack-moon-east-087",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-087"
+    },
+    {
+      "ref": "screen-pack-moon-east-088",
+      "package_key": "pack-moon-east-088",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-088"
+    },
+    {
+      "ref": "screen-pack-moon-east-089",
+      "package_key": "pack-moon-east-089",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-east-089"
+    },
+    {
+      "ref": "screen-pack-moon-west-000",
+      "package_key": "pack-moon-west-000",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-west-000"
+    },
+    {
+      "ref": "screen-pack-moon-extra-000",
+      "package_key": "pack-moon-extra-000",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-extra-000"
+    },
+    {
+      "ref": "screen-pack-moon-extra-001",
+      "package_key": "pack-moon-extra-001",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-extra-001"
+    },
+    {
+      "ref": "screen-pack-moon-extra-002",
+      "package_key": "pack-moon-extra-002",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-extra-002"
+    },
+    {
+      "ref": "screen-pack-moon-extra-003",
+      "package_key": "pack-moon-extra-003",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-extra-003"
+    },
+    {
+      "ref": "screen-pack-moon-extra-004",
+      "package_key": "pack-moon-extra-004",
+      "start": "19:30",
+      "seats": 120,
+      "packages": "pack-moon-extra-004"
+    }
+  ]
+}
